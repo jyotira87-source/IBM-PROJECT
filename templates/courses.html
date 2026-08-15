@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Explorer - EduRecommend AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <div class="brand-icon">🎓</div>
+                    <div class="brand-text">
+                        <span class="brand-name">EduRecommend</span>
+                        <span class="brand-tag">AI</span>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/courses" class="nav-link active">Course Explorer</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Course Explorer Header -->
+        <section class="explorer-header">
+            <div class="section-header">
+                <h2>📚 Course Explorer</h2>
+                <p>Browse all {{ total_count }} available courses. Use filters to find what you need.</p>
+            </div>
+
+            <!-- Search and Filter Section -->
+            <div class="filter-section">
+                <form action="/courses" method="GET" class="filter-form" id="filterForm">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" name="search" class="search-input" 
+                               placeholder="Search courses by name, skill, or keyword..." 
+                               value="{{ search_query }}">
+                    </div>
+                    
+                    <div class="filter-controls">
+                        <div class="filter-group">
+                            <label for="category">Category</label>
+                            <select name="category" id="category" class="filter-select" onchange="this.form.submit()">
+                                <option value="">All Categories</option>
+                                {% for cat in categories %}
+                                <option value="{{ cat }}" {% if selected_category == cat %}selected{% endif %}>{{ cat }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label for="difficulty">Difficulty</label>
+                            <select name="difficulty" id="difficulty" class="filter-select" onchange="this.form.submit()">
+                                <option value="">All Levels</option>
+                                {% for level in difficulty_levels %}
+                                <option value="{{ level }}" {% if selected_difficulty == level %}selected{% endif %}>{{ level }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-small">Filter</button>
+                        <a href="/courses" class="btn-secondary btn-small">Clear</a>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Results count -->
+            <div class="results-info">
+                Showing <strong>{{ filtered_count }}</strong> of <strong>{{ total_count }}</strong> courses
+            </div>
+        </section>
+
+        <!-- Course Grid -->
+        <section class="course-grid-section">
+            {% if courses %}
+            <div class="course-grid">
+                {% for course in courses %}
+                <div class="course-card explorer-card">
+                    <div class="card-body">
+                        <div class="course-category-badge">{{ course.category }}</div>
+                        <h3 class="course-name">{{ course.name }}</h3>
+                        <p class="course-description">{{ course.description[:120] }}{% if course.description|length > 120 %}...{% endif %}</p>
+                        
+                        <div class="course-meta">
+                            <span class="meta-item">
+                                <span class="meta-icon">⭐</span>
+                                {{ course.rating }} / 5.0
+                            </span>
+                            <span class="meta-item">
+                                <span class="meta-icon">📊</span>
+                                {{ course.difficulty }}
+                            </span>
+                            <span class="meta-item">
+                                <span class="meta-icon">⏱️</span>
+                                {{ course.duration }}h
+                            </span>
+                        </div>
+
+                        <div class="skills-tags">
+                            {% set skill_list = course.skills.split() %}
+                            {% for skill in skill_list[:4] %}
+                            <span class="skill-tag">{{ skill }}</span>
+                            {% endfor %}
+                            {% if skill_list|length > 4 %}
+                            <span class="skill-tag skill-more">+{{ skill_list|length - 4 }}</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="empty-state">
+                <div class="empty-icon">🔍</div>
+                <h3>No courses found</h3>
+                <p>Try adjusting your filters or search terms.</p>
+                <a href="/courses" class="btn-secondary">Clear All Filters</a>
+            </div>
+            {% endif %}
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>EduRecommend AI — Built with Python, Flask, scikit-learn & ❤️</p>
+            <p class="footer-note">IBM Training Class Project — Intelligent E-Learning Recommendation System</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

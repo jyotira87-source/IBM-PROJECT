@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduRecommend AI - Smart Course Recommendations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <div class="brand-icon">🎓</div>
+                    <div class="brand-text">
+                        <span class="brand-name">EduRecommend</span>
+                        <span class="brand-tag">AI</span>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="/" class="nav-link active">Home</a>
+                    <a href="/courses" class="nav-link">Course Explorer</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">EduRecommend <span class="highlight">AI</span></h1>
+                <p class="hero-subtitle">Your AI-powered personalized learning assistant</p>
+                <p class="hero-description">Tell us about your interests and goals, and our AI will find the perfect courses for you.</p>
+            </div>
+            <div class="hero-illustration">
+                <div class="ai-badge">
+                    <span class="badge-dot"></span>
+                    AI Powered
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Stats -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-info">
+                        <span class="stat-number">{{ stats.total_courses }}</span>
+                        <span class="stat-label">Courses Available</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏷️</div>
+                    <div class="stat-info">
+                        <span class="stat-number">{{ stats.total_categories }}</span>
+                        <span class="stat-label">Categories</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-info">
+                        <span class="stat-number">{{ stats.avg_rating }}</span>
+                        <span class="stat-label">Average Rating</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🧠</div>
+                    <div class="stat-info">
+                        <span class="stat-number">TF-IDF</span>
+                        <span class="stat-label">AI Algorithm</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Form Section -->
+        <section class="form-section">
+            <div class="section-header">
+                <h2>Get Your Personalized Recommendations</h2>
+                <p>Fill in your details below and let our AI find the best courses for you.</p>
+            </div>
+
+            <form action="/recommend" method="POST" class="recommend-form" id="recommendForm">
+                <div class="form-grid">
+                    <!-- Interests -->
+                    <div class="form-group">
+                        <label for="interests">
+                            <span class="label-icon">🎯</span>
+                            Your Interests
+                        </label>
+                        <select name="interests" id="interests" class="form-select">
+                            <option value="">Select an interest...</option>
+                            {% for category in categories %}
+                            <option value="{{ category }}">{{ category }}</option>
+                            {% endfor %}
+                        </select>
+                        <span class="form-hint">E.g., Data Science, Programming, Cybersecurity</span>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="form-group">
+                        <label for="skills">
+                            <span class="label-icon">🛠️</span>
+                            Your Skills
+                        </label>
+                        <input type="text" name="skills" id="skills" class="form-input" 
+                               placeholder="e.g., Python, SQL, Machine Learning" 
+                               value="">
+                        <span class="form-hint">Separate multiple skills with commas</span>
+                    </div>
+
+                    <!-- Difficulty -->
+                    <div class="form-group">
+                        <label for="difficulty">
+                            <span class="label-icon">📊</span>
+                            Difficulty Level
+                        </label>
+                        <select name="difficulty" id="difficulty" class="form-select">
+                            <option value="">Any Level</option>
+                            {% for level in difficulty_levels %}
+                            <option value="{{ level }}">{{ level }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <!-- Learning Goal -->
+                    <div class="form-group">
+                        <label for="goal">
+                            <span class="label-icon">🏆</span>
+                            Learning Goal
+                        </label>
+                        <select name="goal" id="goal" class="form-select">
+                            <option value="">Select a goal...</option>
+                            <option value="Become a Data Scientist">Become a Data Scientist</option>
+                            <option value="Become a Software Developer">Become a Software Developer</option>
+                            <option value="Learn AI">Learn AI</option>
+                            <option value="Learn Web Development">Learn Web Development</option>
+                            <option value="Become a Cybersecurity Expert">Become a Cybersecurity Expert</option>
+                            <option value="Build Mobile Apps">Build Mobile Apps</option>
+                            <option value="Master Cloud Computing">Master Cloud Computing</option>
+                            <option value="Start a Tech Career">Start a Tech Career</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary btn-large" id="submitBtn">
+                    <span class="btn-icon">🤖</span>
+                    Get My AI Recommendations
+                </button>
+            </form>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works">
+            <div class="section-header">
+                <h2>How It Works</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">📝</div>
+                    <h3>Tell Us About You</h3>
+                    <p>Share your interests, skills, and learning goals</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">🧠</div>
+                    <h3>AI Analyzes</h3>
+                    <p>Our TF-IDF + Cosine Similarity engine finds matches</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">🎯</div>
+                    <h3>Get Recommendations</h3>
+                    <p>Receive your top 5 personalized course recommendations</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>EduRecommend AI — Built with Python, Flask, scikit-learn & ❤️</p>
+            <p class="footer-note">IBM Training Class Project — Intelligent E-Learning Recommendation System</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

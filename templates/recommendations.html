@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Recommendations - EduRecommend AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <div class="brand-icon">🎓</div>
+                    <div class="brand-text">
+                        <span class="brand-name">EduRecommend</span>
+                        <span class="brand-tag">AI</span>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/courses" class="nav-link">Course Explorer</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Recommendations Section -->
+        <section class="recommendations-section">
+            <div class="section-header">
+                <h2>Your Top 5 Recommended Courses</h2>
+                <p class="input-summary">
+                    Based on your interests in 
+                    <strong>{{ student_input.interests or 'various topics' }}</strong>, 
+                    skills in <strong>{{ student_input.skills or 'various areas' }}</strong>, 
+                    and goal to <strong>{{ student_input.goal or 'learn and grow' }}</strong>.
+                </p>
+            </div>
+
+            {% if error %}
+            <div class="error-card">
+                <div class="error-icon">⚠️</div>
+                <p class="error-message">{{ error }}</p>
+                <a href="/" class="btn-secondary">Try Again</a>
+            </div>
+            {% endif %}
+
+            {% if recommendations %}
+            <div class="recommendations-grid">
+                {% for course in recommendations %}
+                <div class="course-card recommendation-card">
+                    <div class="card-header">
+                        <div class="card-rank">#{{ loop.index }}</div>
+                        <div class="match-badge">
+                            <div class="match-ring">
+                                <svg viewBox="0 0 36 36" class="match-svg">
+                                    <path class="match-bg" d="M18 2.0845
+                                        a 15.9155 15.9155 0 0 1 0 31.831
+                                        a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        fill="none" stroke="#e6e6e6" stroke-width="3"/>
+                                    <path class="match-fill" d="M18 2.0845
+                                        a 15.9155 15.9155 0 0 1 0 31.831
+                                        a 15.9155 15.9155 0 0 1 0 -31.831"
+                                        fill="none" stroke="#4CAF50" stroke-width="3"
+                                        stroke-dasharray="{{ course.similarity }}, 100"
+                                        stroke-linecap="round"/>
+                                </svg>
+                                <span class="match-percent">{{ course.similarity }}%</span>
+                            </div>
+                            <span class="match-label">Match</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="course-category-badge">{{ course.category }}</div>
+                        <h3 class="course-name">{{ course.name }}</h3>
+                        
+                        <div class="course-meta">
+                            <span class="meta-item">
+                                <span class="meta-icon">⭐</span>
+                                {{ course.rating }} / 5.0
+                            </span>
+                            <span class="meta-item">
+                                <span class="meta-icon">📊</span>
+                                {{ course.difficulty }}
+                            </span>
+                            <span class="meta-item">
+                                <span class="meta-icon">⏱️</span>
+                                {{ course.duration }} hours
+                            </span>
+                        </div>
+
+                        <div class="skills-tags">
+                            {% for skill in course.skills.split()[:4] %}
+                            <span class="skill-tag">{{ skill }}</span>
+                            {% endfor %}
+                        </div>
+
+                        <div class="explanation-box">
+                            <div class="explanation-header">
+                                <span class="explanation-icon">💡</span>
+                                Why recommended?
+                            </div>
+                            <p class="explanation-text">{{ course.explanation }}</p>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="actions-section">
+                <a href="/" class="btn-primary">
+                    <span class="btn-icon">🔄</span>
+                    Try Again
+                </a>
+                <a href="/courses" class="btn-secondary">
+                    <span class="btn-icon">📚</span>
+                    Browse All Courses
+                </a>
+            </div>
+            {% endif %}
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>EduRecommend AI — Built with Python, Flask, scikit-learn & ❤️</p>
+            <p class="footer-note">IBM Training Class Project — Intelligent E-Learning Recommendation System</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

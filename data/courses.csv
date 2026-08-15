@@ -1,0 +1,201 @@
+course_id,course_name,category,description,skills,difficulty,duration,rating
+1,Python for Beginners,Programming,"Learn Python programming from scratch - variables, loops, functions, and basic data structures","Python Programming Coding Logic",Beginner,20,4.7
+2,Advanced Python Programming,Programming,"Master Python with decorators, generators, context managers, and advanced OOP","Python OOP Decorators Generators",Advanced,35,4.8
+3,Java Fundamentals,Programming,"Core Java concepts including OOP, exception handling, and collections framework","Java OOP Exception Handling Collections",Beginner,25,4.6
+4,JavaScript Essentials,Programming,"Modern JavaScript including ES6+, async/await, and DOM manipulation","JavaScript DOM Async Programming",Beginner,22,4.5
+5,C++ Programming Masterclass,Programming,"Comprehensive C++ covering pointers, memory management, and STL","C++ Pointers Memory STL",Intermediate,40,4.7
+6,C# .NET Development,Programming,"Build applications with C# and .NET framework including ASP.NET","C# .NET ASP MVC",Intermediate,35,4.6
+7,Ruby on Rails Basics,Programming,"Introduction to Ruby programming and Rails web framework","Ruby Rails MVC Database",Beginner,28,4.4
+8,Go Programming Language,Programming,"Learn Go for concurrent and systems programming","Go Concurrency Systems Programming",Intermediate,30,4.5
+9,Rust Systems Programming,Programming,"Systems programming with Rust focusing on safety and performance","Rust Memory Safety Systems Concurrency",Advanced,45,4.9
+10,PHP Web Development,Programming,"Server-side web development with PHP and MySQL","PHP MySQL Web Development Server",Beginner,25,4.3
+11,Swift iOS Development,Programming,"iOS app development with Swift and Xcode","Swift iOS Xcode UIKit",Intermediate,35,4.7
+12,Kotlin Android Development,Programming,"Android app development with Kotlin and Android Studio","Kotlin Android Jetpack Gradle",Intermediate,35,4.6
+13,TypeScript for Beginners,Programming,"Typed JavaScript with TypeScript - interfaces, generics, and modules","TypeScript JavaScript Types Generics",Beginner,20,4.5
+14,Data Science Fundamentals,Data Science,"Introduction to data science concepts, data cleaning, and exploratory analysis","Data Analysis Statistics Python Pandas",Beginner,30,4.8
+15,Machine Learning Basics,Data Science,"Core ML algorithms - regression, classification, clustering, and evaluation","Machine Learning Python Scikit-learn Algorithms",Intermediate,35,4.8
+16,Deep Learning with TensorFlow,Data Science,"Neural networks, CNN, RNN with TensorFlow and Keras","Deep Learning TensorFlow Keras Neural Networks",Advanced,45,4.9
+17,Data Visualization with Python,Data Science,"Create stunning visualizations using Matplotlib, Seaborn, and Plotly","Python Matplotlib Seaborn Plotly Visualization",Intermediate,25,4.6
+18,Statistical Analysis for Data Science,Data Science,"Statistical methods including hypothesis testing, regression, and probability","Statistics Probability Hypothesis Testing R",Intermediate,30,4.5
+19,SQL for Data Analysis,Data Science,"Master SQL queries for data extraction, transformation, and analysis","SQL Queries Data Analysis Aggregation Joins",Beginner,20,4.7
+20,Big Data with Hadoop,Data Science,"Distributed data processing using Hadoop ecosystem and MapReduce","Hadoop MapReduce HDFS Big Data",Advanced,40,4.4
+21,Apache Spark for Data Science,Data Science,"Large-scale data processing with PySpark and Spark SQL","Spark PySpark SQL Big Data",Advanced,35,4.7
+22,Natural Language Processing,Data Science,"Text processing, sentiment analysis, and language models with NLTK and spaCy","NLP Python NLTK spaCy Text Processing",Advanced,40,4.8
+23,Time Series Analysis,Data Science,"Forecasting and analysis of time series data with Python","Time Series Python Forecasting Statsmodels",Advanced,30,4.5
+24,Recommendation Systems,Data Science,"Build collaborative and content-based filtering recommendation engines","Recommendation Systems Python Collaborative Content",Advanced,35,4.7
+25,Artificial Intelligence Fundamentals,Artificial Intelligence,"Core AI concepts including search algorithms, knowledge representation, and planning","AI Search Algorithms Logic Knowledge Representation",Intermediate,30,4.8
+26,Machine Learning with Python,Artificial Intelligence,"Practical ML implementation with Python and scikit-learn","Python Machine Learning Scikit-learn Supervised",Intermediate,35,4.7
+27,Neural Networks and Deep Learning,Artificial Intelligence,"Deep neural networks, backpropagation, and advanced architectures","Neural Networks Deep Learning Backpropagation CNN",Advanced,45,4.9
+28,Computer Vision with OpenCV,Artificial Intelligence,"Image processing, object detection, and face recognition with OpenCV","Computer Vision OpenCV Image Processing Detection",Advanced,40,4.6
+29,Reinforcement Learning,Artificial Intelligence,"RL algorithms including Q-learning, policy gradients, and deep RL","Reinforcement Learning Q-Learning Policy Gradient",Advanced,50,4.5
+30,AI Ethics and Responsible AI,Artificial Intelligence,"Ethical considerations in AI development, bias detection, and fairness","AI Ethics Fairness Bias Mitigation Responsible AI",Beginner,15,4.8
+31,Expert Systems and Knowledge Graphs,Artificial Intelligence,"Build rule-based expert systems and knowledge graph databases","Expert Systems Knowledge Graphs Rules Inference",Advanced,35,4.4
+32,Generative AI with LLMs,Artificial Intelligence,"Working with large language models, prompt engineering, and GPT APIs","Generative AI LLM Prompt Engineering GPT",Advanced,25,4.9
+33,AI for Robotics,Artificial Intelligence,"Apply AI techniques to robotics - path planning, SLAM, and control","Robotics AI Path Planning SLAM Control Systems",Advanced,45,4.6
+34,Introduction to Autonomous Systems,Artificial Intelligence,"Fundamentals of autonomous vehicles and intelligent systems","Autonomous Systems Self-Driving Sensors AI",Intermediate,30,4.5
+35,Web Development Fundamentals,Web Development,"Complete web development with HTML5, CSS3, and responsive design","HTML CSS Responsive Design Web Standards",Beginner,20,4.7
+36,Full Stack Web Development,Web Development,"Frontend and backend web development with modern frameworks","Full Stack JavaScript Node React MongoDB",Intermediate,50,4.8
+37,React.js for Beginners,Web Development,"Build interactive UIs with React including hooks, state, and components","React JavaScript Hooks Components JSX",Intermediate,30,4.7
+38,Vue.js Framework,Web Development,"Progressive web applications with Vue.js, Vuex, and Vue Router","Vue JavaScript Vuex Router SPA",Intermediate,28,4.5
+39,Angular Development,Web Development,"Enterprise web applications with Angular, TypeScript, and RxJS","Angular TypeScript RxJS MVC Enterprise",Intermediate,35,4.6
+40,Node.js Backend Development,Web Development,"Server-side JavaScript with Node.js, Express, and REST APIs","Node JavaScript Express REST API Backend",Intermediate,30,4.7
+41,Django Web Framework,Web Development,"Full-stack Python web development with Django ORM and admin","Python Django ORM REST Authentication",Intermediate,35,4.8
+42,Flask Web Development,Web Development,"Lightweight Python web applications with Flask and Jinja templating","Python Flask Jinja REST API Web",Beginner,20,4.6
+43,ASP.NET Core Development,Web Development,"Cross-platform web development with ASP.NET Core and MVC","C# ASP.NET Core MVC Entity Framework",Intermediate,35,4.5
+44,GraphQL API Development,Web Development,"Modern API development with GraphQL, Apollo, and subscriptions","GraphQL API Apollo Node Schema Design",Intermediate,25,4.6
+45,Responsive Web Design,Web Development,"Mobile-first responsive design with CSS Grid, Flexbox, and media queries","HTML CSS Flexbox Grid Responsive Design",Beginner,18,4.8
+46,Web Performance Optimization,Web Development,"Optimize websites for speed, Core Web Vitals, and Lighthouse scores","Web Performance Optimization Caching CDN",Advanced,20,4.5
+47,Progressive Web Apps,Web Development,"Build installable web apps with service workers and offline support","PWA Service Workers Offline Cache Web App",Intermediate,25,4.6
+48,Cybersecurity Fundamentals,Cybersecurity,"Core cybersecurity concepts including threats, vulnerabilities, and defenses","Cybersecurity Security Threats Defense Network",Beginner,25,4.7
+49,Network Security,Cybersecurity,"Secure network infrastructure with firewalls, VPNs, and intrusion detection","Network Security Firewalls VPN IDS Protocols",Intermediate,30,4.6
+50,Ethical Hacking and Penetration Testing,Cybersecurity,"Learn ethical hacking techniques, vulnerability assessment, and penetration testing","Ethical Hacking Penetration Testing Kali Linux",Advanced,45,4.8
+51,Web Application Security,Cybersecurity,"Secure web applications against OWASP Top 10 vulnerabilities","Web Security OWASP XSS SQL Injection Authentication",Intermediate,25,4.7
+52,Cryptography and Encryption,Cybersecurity,"Mathematical foundations of cryptography and modern encryption algorithms","Cryptography Encryption AES RSA Hashing",Advanced,35,4.5
+53,Security Operations and SIEM,Cybersecurity,"Security monitoring, incident response, and SIEM tools","SOC SIEM Incident Response Monitoring Security",Intermediate,30,4.4
+54,Cloud Security Essentials,Cybersecurity,"Security best practices for cloud environments and DevSecOps","Cloud Security AWS Azure DevSecOps IAM",Intermediate,28,4.6
+55,Digital Forensics and Investigation,Cybersecurity,"Computer forensics, evidence collection, and incident investigation","Digital Forensics Evidence Investigation Memory Analysis",Advanced,40,4.5
+56,Malware Analysis and Reverse Engineering,Cybersecurity,"Analyze malware behavior and reverse engineer malicious code","Malware Reverse Engineering Assembly Debugging",Advanced,50,4.7
+57,Growth Hacking with Digital Marketing,Digital Marketing,"Data-driven marketing strategies for rapid business growth","Digital Marketing Growth SEO Analytics Content",Beginner,20,4.6
+58,Social Media Marketing Masterclass,Digital Marketing,"Master social media platforms, content strategy, and paid advertising","Social Media Marketing Content Strategy Ads Analytics",Beginner,25,4.5
+59,SEO and Search Engine Marketing,Digital Marketing,"Search engine optimization and paid search marketing techniques","SEO SEM Keyword Research Analytics Google",Intermediate,20,4.7
+60,Content Marketing Strategy,Digital Marketing,"Create compelling content that drives engagement and conversions","Content Marketing Strategy Writing Blogging Email",Beginner,18,4.4
+61,Email Marketing Automation,Digital Marketing,"Build email campaigns, automation workflows, and conversion funnels","Email Marketing Automation Campaigns Analytics CRM",Intermediate,15,4.3
+62,Google Analytics and Data-Driven Marketing,Digital Marketing,"Master Google Analytics for marketing insights and optimization","Google Analytics Data Analysis Marketing Reporting",Intermediate,22,4.6
+63,Digital Advertising and PPC,Digital Marketing,"Paid advertising across Google Ads, Facebook Ads, and programmatic","PPC Google Ads Facebook Ads Display Advertising",Intermediate,28,4.5
+64,Marketing Analytics and ROI,Digital Marketing,"Measure marketing performance, attribution modeling, and ROI analysis","Marketing Analytics Attribution ROI KPI Dashboard",Advanced,25,4.4
+65,Cloud Computing with AWS,Cloud Computing,"AWS services including EC2, S3, Lambda, and cloud architecture","AWS EC2 S3 Lambda Cloud Architecture",Intermediate,35,4.8
+66,Microsoft Azure Fundamentals,Cloud Computing,"Azure cloud services, virtual machines, and cloud solutions","Azure Cloud Virtual Machines Active Directory",Beginner,30,4.7
+67,Google Cloud Platform,Cloud Computing,"GCP services including Compute Engine, BigQuery, and Kubernetes","GCP Compute Engine BigQuery Kubernetes Cloud",Intermediate,35,4.6
+68,DevOps with Docker and Kubernetes,Cloud Computing,"Containerization and orchestration with Docker and Kubernetes","Docker Kubernetes Containers Orchestration DevOps",Advanced,40,4.8
+69,Cloud Architecture Design,Cloud Computing,"Design scalable, resilient, and cost-effective cloud architectures","Cloud Architecture Scalability Resilience Design Patterns",Advanced,30,4.7
+70,Serverless Computing,Cloud Computing,"Build serverless applications using AWS Lambda and Azure Functions","Serverless Lambda Functions FaaS Event-Driven",Intermediate,20,4.5
+71,Infrastructure as Code,Cloud Computing,"Automate infrastructure with Terraform, CloudFormation, and Ansible","Terraform CloudFormation Ansible IaC Automation",Advanced,28,4.6
+72,Multi-Cloud Strategies,Cloud Computing,"Manage and optimize resources across multiple cloud providers","Multi-Cloud AWS Azure GCP Hybrid Cloud Management",Advanced,25,4.4
+73,Database Design and Management,Data Engineering,"Relational database design, normalization, and query optimization","SQL Database Design Normalization Indexing Transactions",Intermediate,30,4.7
+74,NoSQL Databases,Data Engineering,"Working with MongoDB, Cassandra, and Redis for modern applications","NoSQL MongoDB Cassandra Redis Document Store",Intermediate,25,4.6
+75,Data Warehousing and ETL,Data Engineering,"Design data warehouses and build ETL pipelines","Data Warehouse ETL Dimensional Modeling SQL",Advanced,35,4.5
+76,Apache Kafka and Stream Processing,Data Engineering,"Event streaming with Kafka, stream processing, and real-time data","Kafka Stream Processing Event-Driven Real-Time",Advanced,30,4.7
+77,Data Pipeline Engineering,Data Engineering,"Build robust data pipelines with Airflow, Luigi, and Python","Data Pipeline Airflow Python ETL Automation",Advanced,35,4.6
+78,Database Administration,Data Engineering,"Manage, backup, and optimize production databases","DBA Database Administration Backup Performance Tuning",Intermediate,30,4.5
+79,Data Modeling and Architecture,Data Engineering,"Design enterprise data models and data architecture strategies","Data Modeling Architecture ERD Dimensional Design",Advanced,28,4.4
+80,ETL with Python and SQL,Data Engineering,"Extract, transform, and load data using Python and SQL","ETL Python SQL Data Transformation Pipelines",Intermediate,22,4.6
+81,Leadership and Team Management,Business & Soft Skills,"Effective leadership strategies, team motivation, and conflict resolution","Leadership Management Team Building Communication",Beginner,20,4.7
+82,Agile and Scrum Methodologies,Business & Soft Skills,"Master Agile principles, Scrum framework, and project management","Agile Scrum Project Management Sprint JIRA",Beginner,18,4.6
+83,Data-Driven Decision Making,Business & Soft Skills,"Make better decisions using data analysis and business intelligence","Decision Making Data Analysis BI KPI Strategy",Intermediate,20,4.5
+84,Technical Writing and Documentation,Business & Soft Skills,"Write clear technical documentation, API docs, and user manuals","Technical Writing Documentation API Docs Communication",Beginner,15,4.4
+85,Public Speaking and Presentations,Business & Soft Skills,"Deliver confident presentations and communicate complex ideas effectively","Public Speaking Presentations Communication Confidence",Beginner,12,4.8
+86,Business Intelligence with Tableau,Business & Soft Skills,"Create interactive dashboards and visual analytics with Tableau","Tableau BI Visualization Dashboards Analytics",Intermediate,25,4.7
+87,Product Management Essentials,Business & Soft Skills,"End-to-end product management from ideation to launch","Product Management Roadmap User Stories Strategy",Intermediate,28,4.6
+88,Negotiation and Influence,Business & Soft Skills,"Master negotiation tactics and persuasive communication","Negotiation Persuasion Communication Conflict Resolution",Beginner,15,4.5
+89,Blockchain Fundamentals,Blockchain,"Understand blockchain technology, distributed ledgers, and smart contracts","Blockchain Distributed Ledgers Smart Contracts Crypto",Beginner,20,4.6
+90,Ethereum and Smart Contracts,Blockchain,"Develop Ethereum smart contracts with Solidity and web3","Ethereum Solidity Smart Contracts Web3 DApp",Advanced,35,4.7
+91,Blockchain Development,Blockchain,"Build decentralized applications on Ethereum and Hyperledger","DApp Blockchain Solidity Hyperledger Ethereum",Advanced,40,4.5
+92,Cryptocurrency Trading and Analysis,Blockchain,"Technical analysis and trading strategies for cryptocurrency markets","Cryptocurrency Trading Technical Analysis Blockchain",Intermediate,20,4.4
+93,Hyperledger Fabric Development,Blockchain,"Enterprise blockchain development with Hyperledger Fabric","Hyperledger Fabric Enterprise Blockchain Chaincode",Advanced,35,4.5
+94,DeFi and Decentralized Finance,Blockchain,"Decentralized finance protocols, lending, and yield farming","DeFi Decentralized Finance Lending Yield Blockchain",Advanced,25,4.6
+95,NFTs and Digital Assets,Blockchain,"Non-fungible tokens, digital art, and NFT marketplace development","NFT Digital Art Marketplace ERC-721 Blockchain",Intermediate,20,4.5
+96,Internet of Things Fundamentals,IoT & Embedded Systems,"IoT architecture, sensors, communication protocols, and platforms","IoT Sensors MQTT Arduino Raspberry Pi",Beginner,25,4.6
+97,Arduino Programming,IoT & Embedded Systems,"Build embedded systems with Arduino microcontrollers and sensors","Arduino C++ Electronics Sensors Microcontrollers",Intermediate,30,4.7
+98,Raspberry Pi Projects,IoT & Embedded Systems,"Hands-on projects with Raspberry Pi, GPIO, and Python","Raspberry Pi Python GPIO Linux Electronics",Intermediate,28,4.6
+99,Embedded Systems with ARM,IoT & Embedded Systems,"ARM microcontroller programming and embedded system design","ARM Embedded C Microcontrollers RTOS Hardware",Advanced,40,4.5
+100,Wireless Communication Protocols,IoT & Embedded Systems,"Bluetooth, WiFi, ZigBee, and LoRaWAN communication protocols","Wireless Bluetooth WiFi ZigBee IoT Protocols",Intermediate,25,4.4
+101,Edge Computing and Fog Computing,IoT & Embedded Systems,"Distributed computing at the edge with IoT devices","Edge Computing Fog IoT Distributed Real-Time",Advanced,30,4.5
+102,Robotics with ROS,IoT & Embedded Systems,"Robot operating system, navigation, and robotic arm control","ROS Robotics Navigation Manipulation Sensors",Advanced,45,4.7
+103,VR/AR Development Fundamentals,Game Development,"Virtual reality and augmented reality development with Unity","VR AR Unity 3D Immersive Development",Intermediate,30,4.6
+104,Unity Game Development,Game Development,"Create 2D and 3D games with Unity engine and C# scripting","Unity C# 2D 3D Game Physics",Intermediate,40,4.7
+105,Unreal Engine 5,Game Development,"AAA game development with Unreal Engine 5 and Blueprints","Unreal Engine Blueprints C++ 3D Rendering",Advanced,50,4.8
+106,Blender 3D Modeling,Game Development,"3D modeling, animation, and rendering with Blender","Blender 3D Modeling Animation Rendering Texturing",Beginner,35,4.6
+107,Game Design Principles,Game Development,"Game mechanics, level design, storytelling, and player psychology","Game Design Mechanics Level Design Storytelling",Beginner,20,4.5
+108,2D Game Development with Pygame,Game Development,"Create 2D games using Python and Pygame library","Python Pygame 2D Game Development Sprites",Intermediate,25,4.5
+109,AI in Gaming,Game Development,"Apply AI techniques for NPC behavior, pathfinding, and game intelligence","Game AI NPC Pathfinding Behavior Trees Unity",Advanced,30,4.6
+110,Computer Graphics and Rendering,Game Development,"Graphics pipeline, shaders, and real-time rendering techniques","Computer Graphics OpenGL Shaders Rendering 3D",Advanced,45,4.7
+111,DevOps Engineering Fundamentals,DevOps,"CI/CD pipelines, version control, and automation fundamentals","DevOps CI/CD Git Jenkins Automation",Beginner,25,4.7
+112,Continuous Integration and Deployment,DevOps,"Automate build, test, and deployment pipelines with modern tools","CI/CD Jenkins GitLab CircleCI Automation Pipeline",Intermediate,28,4.6
+113,Containerization with Docker,DevOps,"Docker containers, images, Compose, and container orchestration","Docker Containers Images Compose Swarm",Intermediate,22,4.8
+114,Kubernetes Orchestration,DevOps,"Kubernetes cluster management, pods, services, and Helm charts","Kubernetes Pods Services Helm Orchestration",Advanced,40,4.7
+115,Infrastructure Automation with Ansible,DevOps,"Automate server configuration and application deployment with Ansible","Ansible Automation Configuration Playbooks DevOps",Intermediate,25,4.5
+116,Monitoring and Observability,DevOps,"Prometheus, Grafana, logging, and distributed tracing","Monitoring Prometheus Grafana Observability Logging",Advanced,28,4.6
+117,Git and Version Control,DevOps,"Master Git branching strategies, rebasing, and collaboration workflows","Git Version Control Branching GitHub Collaboration",Beginner,15,4.8
+118,Mobile App Development with Flutter,Mobile Development,"Cross-platform mobile apps with Flutter and Dart","Flutter Dart Cross-Platform Mobile Widgets",Intermediate,35,4.7
+119,React Native Development,Mobile Development,"Build native mobile apps using React Native and JavaScript","React Native JavaScript Mobile iOS Android",Intermediate,35,4.6
+120,iOS App Development with SwiftUI,Mobile Development,"Modern iOS development with SwiftUI and Combine framework","Swift SwiftUI iOS Apple Combine Mobile",Intermediate,30,4.7
+121,Android Development with Jetpack Compose,Mobile Development,"Modern Android UI development with Jetpack Compose","Android Kotlin Jetpack Compose Mobile UI",Intermediate,30,4.6
+122,Mobile UI/UX Design,Mobile Development,"Design principles for mobile user interfaces and user experience","Mobile UI UX Design Figma Prototyping",Beginner,20,4.5
+123,Cross-Platform Mobile Development,Mobile Development,"Build once, deploy everywhere with multiple frameworks","Cross-Platform Mobile Xamarin Flutter React Native",Intermediate,35,4.4
+124,Mobile App Testing and Quality,Mobile Development,"Testing strategies for mobile apps - unit, integration, and UI testing","Mobile Testing Unit Integration UI Appium",Intermediate,20,4.5
+125,Software Engineering Principles,Software Engineering,"SOLID principles, design patterns, and clean code practices","Software Engineering SOLID Design Patterns Clean Code",Intermediate,25,4.7
+126,System Design and Architecture,Software Engineering,"Design scalable distributed systems and microservices architecture","System Design Architecture Microservices Scalability",Advanced,40,4.8
+127,Microservices Architecture,Software Engineering,"Build and deploy microservices with communication and orchestration","Microservices REST gRPC Service Mesh Event-Driven",Advanced,35,4.7
+128,API Design and Development,Software Engineering,"RESTful and GraphQL API design principles and best practices","API REST GraphQL Design Documentation Swagger",Intermediate,20,4.6
+129,Software Testing and QA,Software Engineering,"Manual and automated testing, test planning, and quality assurance","Testing QA Automation Selenium JUnit Test Planning",Intermediate,25,4.5
+130,Version Control Strategies,Software Engineering,"Advanced Git workflows, branching strategies, and code review","Git Version Control Branching Code Review Advanced",Intermediate,15,4.6
+131,Code Review Best Practices,Software Engineering,"Effective code review techniques for quality and collaboration","Code Review Quality Collaboration Best Practices",Beginner,10,4.5
+132,Agile Software Development,Software Engineering,"Agile methodologies, sprint planning, and retrospective techniques","Agile Scrum Kanban Sprint Retrospective Planning",Beginner,18,4.7
+133,Data Structures and Algorithms,Computer Science,"Fundamental data structures and algorithmic problem solving","Data Structures Algorithms Python Java Problem Solving",Intermediate,40,4.8
+134,Algorithm Analysis and Design,Computer Science,"Time complexity, space complexity, and advanced algorithm design","Algorithms Complexity Analysis Dynamic Programming",Advanced,35,4.7
+135,Discrete Mathematics for CS,Computer Science,"Logic, set theory, graph theory, and combinatorics for computer science","Discrete Math Logic Graph Theory Combinatorics Proofs",Intermediate,30,4.5
+136,Computer Networks,Computer Science,"Network protocols, TCP/IP, routing, and network architecture","Networking TCP/IP Protocols Routing OSI Model",Intermediate,30,4.6
+137,Operating Systems Concepts,Computer Science,"Process management, memory management, file systems, and scheduling","Operating Systems Processes Memory Scheduling Kernel",Advanced,35,4.7
+138,Compiler Design,Computer Science,"Lexical analysis, parsing, code generation, and compiler optimization","Compilers Parsing Lexical Analysis Code Generation",Advanced,45,4.5
+139,Computer Architecture,Computer Science,"CPU design, memory hierarchy, pipelining, and parallel processing","Computer Architecture CPU Memory Pipelining Parallel",Advanced,35,4.6
+140,Programming Language Theory,Computer Science,"Lambda calculus, type systems, and programming language semantics","Programming Languages Theory Lambda Calculus Types",Advanced,40,4.4
+141,Python for Data Science,Data Science,"Python programming specifically for data science applications","Python Data Science NumPy Pandas Matplotlib",Intermediate,25,4.8
+142,Data Mining Techniques,Data Science,"Association rules, clustering, classification, and anomaly detection","Data Mining Clustering Association Anomaly Detection",Advanced,30,4.6
+143,Business Analytics with Excel,Data Science,"Advanced Excel for business analytics, pivot tables, and dashboards","Excel Analytics Pivot Tables Dashboard VBA",Beginner,20,4.5
+144,Feature Engineering for ML,Data Science,"Transform raw data into features for better machine learning models","Feature Engineering Python Data Transformation Selection",Advanced,25,4.7
+145,Model Deployment and MLOps,Data Science,"Deploy ML models to production with monitoring and versioning","MLOps Model Deployment Docker API Monitoring",Advanced,30,4.6
+146,A/B Testing and Experimentation,Data Science,"Design and analyze controlled experiments for data-driven decisions","A/B Testing Statistics Experiment Design Hypothesis",Intermediate,20,4.5
+147,Scalable Data Processing,Data Engineering,"Process large datasets efficiently with distributed computing","Distributed Computing Data Processing Parallel Scalable",Advanced,35,4.5
+148,Real-Time Data Analytics,Data Engineering,"Process and analyze streaming data in real-time","Real-Time Streaming Analytics Kafka Flink",Advanced,30,4.6
+149,Data Governance and Quality,Data Engineering,"Data quality frameworks, governance policies, and data cataloging","Data Governance Quality Cataloging Compliance Metadata",Advanced,25,4.4
+150,Python Automation and Scripting,Programming,"Automate tasks with Python scripts, web scraping, and automation","Python Automation Scripting Web Scraping Selenium",Intermediate,22,4.7
+151,Shell Scripting and Linux,Programming,"Bash scripting, Linux command line, and system administration","Linux Bash Shell Scripting Command Line Administration",Intermediate,25,4.6
+152,Functional Programming with Haskell,Programming,"Pure functional programming with Haskell and category theory","Haskell Functional Programming Monads Purity",Advanced,40,4.5
+153,Concurrent Programming in Java,Programming,"Multithreading, synchronization, and conurrent data structures in Java","Java Concurrency Threads Synchronization Parallel",Advanced,35,4.6
+154,R Programming for Statistics,Data Science,"Statistical computing and graphics with R language","R Statistics Data Analysis Visualization Programming",Intermediate,25,4.5
+155,SAS Programming for Analytics,Data Science,"Enterprise analytics using SAS programming and statistical procedures","SAS Analytics Statistics Data Programming Enterprise",Intermediate,30,4.4
+156,MATLAB for Engineers,Data Science,"Numerical computing and simulation with MATLAB","MATLAB Numerical Computing Simulation Engineering",Intermediate,25,4.5
+157,Quantum Computing Fundamentals,Computer Science,"Quantum mechanics, qubits, quantum gates, and quantum algorithms","Quantum Computing Qubits Gates Algorithms Physics",Advanced,40,4.6
+158,Bioinformatics with Python,Data Science,"Computational biology, DNA sequence analysis, and genomics","Bioinformatics Python DNA Genomics Computational Biology",Advanced,35,4.5
+159,Computational Finance,Data Science,"Financial modeling, algorithmic trading, and risk analysis with Python","Finance Quantitative Analysis Trading Risk Python",Advanced,30,4.6
+160,Supply Chain Analytics,Data Science,"Data-driven optimization of supply chain operations and logistics","Supply Chain Analytics Optimization Logistics Python",Intermediate,25,4.4
+161,Customer Analytics and CRM,Data Science,"Analyze customer behavior, segmentation, and lifetime value","Customer Analytics Segmentation CRM Python SQL",Intermediate,22,4.5
+162,Sports Analytics,Data Science,"Statistical analysis of sports data, player performance, and predictions","Sports Analytics Statistics Python Data Visualization",Intermediate,20,4.4
+163,Environmental Data Science,Data Science,"Analyze environmental data for climate change and sustainability","Environmental Data Climate Science Python Geospatial",Intermediate,25,4.5
+164,Healthcare Data Analytics,Data Science,"Healthcare data analysis, EHR systems, and clinical analytics","Healthcare Data Analytics EHR Python Medical",Advanced,30,4.6
+165,Data Storytelling and Communication,Data Science,"Present data insights effectively with narratives and visualizations","Data Storytelling Communication Visualization Presentation",Beginner,15,4.7
+166,Functional Testing with Selenium,Software Engineering,"Automated browser testing with Selenium WebDriver and Python","Selenium Testing Automation Python Browser WebDriver",Intermediate,25,4.6
+167,Performance Testing with JMeter,Software Engineering,"Load testing, stress testing, and performance analysis with JMeter","Performance Testing JMeter Load Stress Benchmarking",Intermediate,22,4.4
+168,API Testing with Postman,Software Engineering,"Automated API testing, collections, and Newman integration","API Testing Postman Newman Automation REST",Beginner,15,4.6
+169,Behavior Driven Development,Software Engineering,"BDD with Cucumber, Gherkin, and collaboration between teams","BDD Cucumber Gherkin Collaboration Testing Agile",Intermediate,20,4.5
+170,Chaos Engineering,Software Engineering,"Test system resilience by intentionally injecting failures","Chaos Engineering Resilience Testing Failure Injection",Advanced,25,4.4
+171,Cloud Native Development,Cloud Computing,"Build applications optimized for cloud platforms and microservices","Cloud Native Microservices Containers Orchestration 12-Factor",Advanced,30,4.6
+172,FinOps for Cloud,Cloud Computing,"Optimize cloud costs and financial management for cloud operations","FinOps Cloud Cost Optimization Finance Management",Intermediate,20,4.4
+173,Cloud Migration Strategies,Cloud Computing,"Plan and execute migration of on-premise systems to cloud","Cloud Migration Strategy Lift-Shift Re-architecture",Advanced,25,4.5
+174,Edge AI and TinyML,Artificial Intelligence,"Deploy machine learning models on edge devices with limited resources","Edge AI TinyML Embedded TensorFlow Lite Optimization",Advanced,35,4.6
+175,Explainable AI (XAI),Artificial Intelligence,"Interpret and explain machine learning model predictions","XAI Interpretability SHAP LIME Explainable ML Model",Advanced,25,4.5
+176,Federated Learning,Artificial Intelligence,"Train ML models across decentralized devices without sharing data","Federated Learning Privacy Decentralized FL Aggregation",Advanced,30,4.5
+177,MLOps: Machine Learning Operations,Artificial Intelligence,"End-to-end ML lifecycle management and operations","MLOps ML Lifecycle Pipeline Model Monitoring Versioning",Intermediate,28,4.7
+178,Prompt Engineering Masterclass,Artificial Intelligence,"Advanced techniques for crafting effective AI prompts and interactions","Prompt Engineering AI GPT LLM Optimization Skills",Intermediate,15,4.9
+179,AI-Powered Content Creation,Artificial Intelligence,"Use AI tools for generating written, visual, and audio content","AI Content Writing Image Generation Video Audio",Beginner,12,4.8
+180,Low-Code and No-Code Development,Programming,"Build applications without traditional coding using visual development platforms","Low-Code No-Code Visual Development Bubble Airtable",Beginner,18,4.5
+181,Web3 Development Fundamentals,Blockchain,"Building decentralized applications on Web3 infrastructure and blockchain","Web3 DApps Blockchain Decentralized Wallet",Intermediate,25,4.6
+182,Digital Transformation Strategy,Business & Soft Skills,"Lead digital transformation initiatives and organizational change","Digital Transformation Strategy Change Innovation Technology",Intermediate,20,4.7
+183,Design Thinking for Innovation,Business & Soft Skills,"Human-centered design approach for solving complex problems creatively","Design Thinking Innovation UX Prototyping Empathy",Beginner,18,4.7
+184,Sustainability and Green IT,Cloud Computing,"Environmentally sustainable computing practices and energy-efficient technology","Sustainability Green IT Energy Efficiency Carbon Footprint",Beginner,15,4.5
+185,CRM Implementation and Management,Business & Soft Skills,"Customer relationship management systems, processes, and best practices","CRM Salesforce HubSpot Customer Management Sales",Intermediate,25,4.4
+186,ERP Systems and Enterprise Software,Data Engineering,"Enterprise resource planning systems integration and management","ERP SAP Oracle Enterprise Resource Planning Integration",Advanced,30,4.4
+187,IT Service Management with ITIL,Business & Soft Skills,"ITIL framework for IT service management and best practices","ITIL ITSM Service Management Incident Change Configuration",Intermediate,20,4.5
+188,Cybersecurity Compliance and Governance,Cybersecurity,"Regulatory compliance frameworks for cybersecurity - GDPR, HIPAA, SOX","Cyber Compliance GDPR HIPAA ISO 27001 Auditing",Advanced,25,4.6
+189,Incident Response and Recovery,Cybersecurity,"Develop and execute incident response plans for security breaches","Incident Response Recovery Forensics IR Plan BCP",Advanced,28,4.5
+190,Vulnerability Assessment and Management,Cybersecurity,"Identify, classify, and remediate vulnerabilities in systems","Vulnerability Assessment Scanning Remediation CVSS",Intermediate,22,4.5
+191,Secure Software Development Lifecycle,Cybersecurity,"Incorporate security throughout the software development lifecycle","Secure SDLC DevSecOps Threat Modeling Secure Code",Intermediate,25,4.6
+192,Cloud Computing Security,Cloud Computing,"Securing cloud infrastructure, applications, and data in public clouds","Cloud Security AWS Security Azure Security IAM Encryption",Intermediate,28,4.6
+193,Zero Trust Security Model,Cybersecurity,"Zero trust architecture principles, microsegmentation, and identity-based security","Zero Trust Security Architecture Identity Microsegmentation",Advanced,25,4.5
+194,Blockchain for Supply Chain,Blockchain,"Using blockchain for traceability and fraud prevention in supply chain","Blockchain Supply Chain Traceability Transparency Provenance",Intermediate,20,4.5
+195,Digital Identity and Verifiable Credentials,Blockchain,"Self-sovereign identity and verifiable credentials using blockchain","Decentralized Identity Verifiable Credentials SSI Blockchain",Advanced,28,4.4
+196,Tokenomics and Crypto Economics,Blockchain,"Design and analyze token economies for blockchain projects","Tokenomics Crypto Economics Token Design Incentives Game Theory",Advanced,25,4.6
+197,Biometric Security Systems,Cybersecurity,"Fingerprint, facial recognition, and other biometric authentication systems","Biometrics Fingerprint Facial Recognition Authentication Security",Advanced,30,4.5
+198,Threat Intelligence and Hunting,Cybersecurity,"Proactively search for threats and analyze intelligence data","Threat Intelligence Hunting CTI IOC Threat Analysis",Advanced,35,4.6
+199,Privacy Engineering,Cybersecurity,"Design systems that protect user privacy and comply with data protection laws","Privacy Engineering Data Protection GDPR Differential Privacy",Advanced,25,4.6
+200,AI Safety and Alignment,Artificial Intelligence,"Ensure AI systems are safe, aligned with human values, and controllable","AI Safety Alignment Value Learning Control Simulation",Advanced,30,4.7

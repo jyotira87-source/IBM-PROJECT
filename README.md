@@ -378,16 +378,4 @@ The system can be significantly enhanced with collaborative filtering (learning 
 
 ---
 
-## 18. Presentation Tips for IBM Training Class
-
-1. **Start with the problem** — Students can't find the right courses
-2. **Show the homepage** — Explain the student input form
-3. **Demonstrate a recommendation** — Use the Data Science example
-4. **Explain the AI** — Show the TF-IDF + Cosine Similarity flow
-5. **Show the Course Explorer** — Demonstrate search and filtering
-6. **Discuss the evaluation** — Be honest about what we can and can't measure
-7. **Future ideas** — Collaborative filtering, deep learning, real datasets
-
----
-
 Made with ❤️ for the IBM Training Class Project
